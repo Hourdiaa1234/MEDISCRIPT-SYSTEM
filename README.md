@@ -1,0 +1,1 @@
+Based on your code, it's a MEDISCRIPT SYSTEM, which is a Smart Prescription Analysis Assistant. In your README, you can describe it as a C++ console application designed to manage patient records, analyze prescriptions, perform drug interaction checks, and generate treatment plans.
